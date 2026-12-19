@@ -65,7 +65,7 @@
     },
     "devDependencies": {
         "@babel/preset-typescript": "^7.29.7",
-        "@biomejs/biome": "2.5.15",
+        "@biomejs/biome": "2.6.11",
         "@chromatic-com/storybook": "^5.5.1",
         "@react-router/dev": "^8.4.0",
         "@storybook/addon-a11y": "^10.6.2",
@@ -99,5 +99,5 @@
         "vitest": "^5.0.5",
         "wrangler": "^4.151.0"
     },
-    "packageManager": "pnpm@12.14.0+sha512.c18ba6d87993d3d164cb5e8948f32b2c06ee854487e06cd8d86781342fb3e5bb4634367034711e86802baa9c37bea906ce1929ad08d70884c97d801df13389a6"
+    "packageManager": "pnpm@12.29.0+sha512.deae9ae2928a517c74b622f46829a861265c024d8a26f0900d551a894f026951b8c3a8bfa09cccda152d354adae29fdea33667f67ad6b19c079450a5239a2871"
 }
